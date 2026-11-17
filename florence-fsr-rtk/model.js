@@ -1,0 +1,1 @@
+window.HIXON_MODEL={"files": ["m/f_0.glb", "m/f_1.glb", "m/f_2.glb", "m/f_3.glb", "m/f_4.glb", "m/f_5.glb", "m/f_6.glb"], "bytes": [8633808, 9177060, 9730560, 9355948, 10420456, 9443564, 6775468]};
